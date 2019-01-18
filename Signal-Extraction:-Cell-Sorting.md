@@ -1,0 +1,64 @@
+# Cell Sorting
+
+This page will go over best practices and common issues seen when sorting cells from PCA-ICA. Advice can also apply to other cell sorting algorithms (CNMF, etc.).
+
+## Usage
+
+Usage instructions below for `signalSorter.m`:
+
+__Main inputs__
+- `inputImages` - [x y N] matrix where N = number of images, x/y are dimensions.
+- `inputSignals` - [N frames] _double_ matrix where N = number of signals (traces).
+- `inputMovie` - [x y frames] matrix
+
+__Main outputs__
+- `choices` - [N 1] vector of 1 = cell, 0 = not a cell
+- `inputImagesSorted` - [x y N] filtered by `choices'
+- `inputSignalsSorted` - [N frames] filtered by `choice`
+
+
+``` Matlab
+iopts.inputMovie = inputMovie; % movie associated with traces
+iopts.valid = 'neutralStart'; % all choices start out gray or neutral to not bias user
+iopts.cropSizeLength = 20; % region, in px, around a signal source for transient cut movies (subplot 2)
+iopts.cropSize = 20; % see above
+iopts.medianFilterTrace = 0; % whether to subtract a rolling median from trace
+iopts.subtractMean = 0; % whether to subtract the trace mean
+iopts.movieMin = -0.01; % helps set contrast for subplot 2, preset movie min here or it is calculated
+iopts.movieMax = 0.05; % helps set contrast for subplot 2, preset movie max here or it is calculated
+iopts.backgroundGood = [208,229,180]/255;
+iopts.backgroundBad = [244,166,166]/255;
+iopts.backgroundNeutral = repmat(230,[1 3])/255;
+[inputImagesSorted, inputSignalsSorted, choices] = signalSorter(inputImages, inputSignals, 'options',iopts);
+```
+![image](https://user-images.githubusercontent.com/5241605/47396409-68da7b00-d6df-11e8-8c91-e85c3af356b5.png)
+
+![out-1](https://user-images.githubusercontent.com/5241605/34796712-3868cb3a-f60b-11e7-830e-8eec5b2c76d7.gif)
+
+## Best practices
+
+* Always sort the cells with the trace, filter, and either images or video cut to transients in the movie.
+* This gets around two types of cells: those with irregular firing patterns that might be thrown out (see below) or those whose filter and traces look good, but are either fragments of a high SNR cell (see __Common issues__) or not actually a cell (e.g. a particulate in the field of view that has transient-like movement).
+
+### Example of a good cell with GCaMP like rise/decay and for one-photon miniature microscope movies, has nice 2D Gaussian-like shape during transients in the movie.
+![out-1](https://user-images.githubusercontent.com/5241605/34796712-3868cb3a-f60b-11e7-830e-8eec5b2c76d7.gif)
+
+### Example of good cells on left and bad on right. Subplots: CELLMax output, mean movie frame centered on the cell and aligned to cell transients, and example CELLMax traces.
+![image](https://user-images.githubusercontent.com/5241605/35294233-e0ec1ca2-002a-11e8-837c-857c93a6c810.png)
+
+### Additional examples of good cells.
+![image](https://cloud.githubusercontent.com/assets/5241605/10896133/e6c55e7a-816c-11e5-8527-f730ea0f7265.png)
+![image](https://cloud.githubusercontent.com/assets/5241605/11968975/bc4f24dc-a8c7-11e5-8b87-cf39eb52b62b.png)
+
+### Good cells with their matched movies aligned to algorithm (PCA-ICA in this case) detected transients.
+![image](https://cloud.githubusercontent.com/assets/5241605/26423683/67e85184-4083-11e7-88ff-f3bbe3600ffc.png)
+![output3](https://cloud.githubusercontent.com/assets/5241605/26423903/426a38b8-4084-11e7-93d5-f9962ea5b826.gif)
+![image](https://cloud.githubusercontent.com/assets/5241605/26423927/52804e2c-4084-11e7-8184-f3ae240dedea.png)
+![output5](https://cloud.githubusercontent.com/assets/5241605/26423979/7f5348fa-4084-11e7-8c62-a277ecbbd13a.gif)
+
+### As noted, without the transient aligned movie (see above), cells with unusual traces might be discarded, e.g. all three below are actual cells when the movie is visualized.
+![image](https://cloud.githubusercontent.com/assets/5241605/11164758/4ea1c02a-8aae-11e5-90bf-b6314eebb53a.png)
+
+## Common issues
+
+* Cells with high SNR will sometimes have their cells split. Refer to algorithm specific to note how to get around this problem.
