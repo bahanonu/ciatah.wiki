@@ -1,6 +1,9 @@
 # Imaging analysis methods and code
 Outline of outside code, software packages, or techniques relevant to calcium imaging analysis. Also includes links to papers or GitHub code repositories.
 
+Find an overview of calcium imaging analysis methods at https://bahanonu.com/brain/#c20181209. Or see below.
+![image](https://user-images.githubusercontent.com/5241605/51403860-954b3b00-1b06-11e9-8b36-78c7d5420c1d.png)
+
 ## Image Registration
 - Turboreg
   - http://bigwww.epfl.ch/thevenaz/turboreg/
