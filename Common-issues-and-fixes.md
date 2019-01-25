@@ -52,6 +52,10 @@ No class MIJ can be located on the Java class path
 
 - The contrast (e.g. min/max) are estimated automatically from movie data, but will not always be the optimal display for manual human sorting of data. To improve the contrast, press `q` while in the interface and adjust the min/max values until you are in a satisfactory range. See below.
 
+Default contrast:
+
 ![image](https://user-images.githubusercontent.com/5241605/51729221-9e1c9f00-2027-11e9-9b78-1a49420b717a.png)
+
+Contrast after user editing:
 
 ![image](https://user-images.githubusercontent.com/5241605/51729256-c0162180-2027-11e9-9966-605d114591d0.png)
