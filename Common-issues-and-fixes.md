@@ -47,3 +47,11 @@ No class MIJ can be located on the Java class path
 - For example, in `viewMovie`, the below `Image movie regexp` setting should be changed to `concat` correspond to the demo raw imaging data's name.
 
 ![image](https://user-images.githubusercontent.com/5241605/51725501-63ab0600-2017-11e9-94e3-182fcd55fa22.png)
+
+## Contrast is low on cell transient ΔF/F movies using `computeManualSortSignals`
+
+- The contrast (e.g. min/max) are estimated automatically from movie data, but will not always be the optimal display for manual human sorting of data. To improve the contrast, press `q` while in the interface and adjust the min/max values until you are in a satisfactory range. See below.
+
+![image](https://user-images.githubusercontent.com/5241605/51729221-9e1c9f00-2027-11e9-9b78-1a49420b717a.png)
+
+![image](https://user-images.githubusercontent.com/5241605/51729256-c0162180-2027-11e9-9966-605d114591d0.png)
