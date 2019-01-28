@@ -60,7 +60,7 @@ Contrast after user editing:
 
 ![image](https://user-images.githubusercontent.com/5241605/51729256-c0162180-2027-11e9-9966-605d114591d0.png)
 
-## Blank frames or entire frames baseline shifted after motion correction in `modelPreprocessMovie`
+## Blank frames or entire frames have baseline shifted after motion correction in `modelPreprocessMovie`
 
 - This normally occurs when `transfturboreg` is selected as the `registrationFxn`, in some Windows editions and OSX versions this leads to random baseline shifts. If this occurs change `registrationFxn` to `imtransform`. See below (green selected option).
 
