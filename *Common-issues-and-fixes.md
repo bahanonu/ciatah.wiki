@@ -13,6 +13,23 @@ java.lang.OutOfMemoryError: GC overhead limit exceeded
 	at java.lang.StringBuilder.<init>(Unknown Source)
 ```
 
+## Fiji won't start using `Miji` or `MIJ.start`
+
+- If calling `Miji` or `MIJ.start` does not lead to a Fiji GUI appearing (e.g. the below output is seen in the command window), this is likely because the last Fiji/ImageJ instance was closed improperly (e.g. by closing ImageJ with `File->Quit` or pressing the close button instead of `MIJ.exit` in the Matlab command window), leading to a headless Fiji that cannot be properly closed by Miji/Matlab. 
+```Matlab
+--------------------------------------------------------------
+Status> ImageJ is already started.
+--------------------------------------------------------------
+```
+
+If this occurs, run the following commands one at a time:
+```Matlab
+resetMiji
+% An instance of Miji should appear.
+currP=pwd;Miji;cd(currP);
+MIJ.exit
+```
+
 ## `downloadCnmfGithubRepositories.m` not downloading correctly
 
 - If when trying to download using `downloadCnmfGithubRepositories.m` the below error is encountered, try to run `downloadCnmfGithubRepositories` several more times as `websave` (MATLAB built-in function) sometimes momentarily does not obtain the correct write permissions and fails.
