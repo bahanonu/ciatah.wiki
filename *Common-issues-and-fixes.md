@@ -2,6 +2,20 @@
 
 Page outlines some common issues that may be encountered due to MATLAB, Fiji, or other quirks specific to the computing environment of `calciumImagingAnalysis`.
 
+## PCA-ICA, CNMF-E, or other cell extraction algorithm's don't produce sensible output.
+
+- When running `modelPreprocessMovie` a dialog box appears showing the available analysis steps. Certain combinations of these steps make sense while others should be avoided.
+- For example, normally users want `turboreg->crop->dfof->downsampleTime`.
+- An invalid input would be `turboreg->crop->dfof->dfstd->downsampleTime`. Since calculating the dF/F then dF/std is problematic. 
+- For two photon data, it is sometimes desired to have `medianFilter->turboreg->crop->dfstd (or dfof)->downsampleTime`.
+- In general, `fft_highpass` and `fft_lowpass` should be avoided since they are meant to be run on stand-alone movies for specific purposes rather than included in the general pipeline.
+
+![image](https://user-images.githubusercontent.com/5241605/51938177-54cea580-23c1-11e9-9d5d-2e7cf6170c5b.png)
+
+- Remember at the options screen (see below) to select a spatial filtering there under the option `filterBeforeRegister` instead of selecting the `spatialFilter` option before the `turboreg` option in the analysis steps screen.
+
+![image](https://user-images.githubusercontent.com/5241605/51938312-9fe8b880-23c1-11e9-9592-54d29160f8e6.png)
+
 ## Out of memory using `Miji`
 
 -  If you get a `java.lang.OutOfMemoryError: GC overhead limit exceeded` style error (see below) when trying to open a movie with `Miji`, make sure that you initialize MATLAB in the `calciumImagingAnalysis` path or place the `java.opts` file in your MATLAB start-up folder. 
