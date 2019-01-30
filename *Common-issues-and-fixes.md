@@ -1,6 +1,6 @@
 # Common issues and fixes
 
-Page outlines some common issues that may be encountered due to MATLAB, Fiji, or other quirks specific to the computing environment of `calciumImagingAnalysis`.
+Page outlines some common issues and fixes to them that may be encountered while using `calciumImagingAnalysis`. These are mostly due to quirks specific to MATLAB, Fiji, or the computing environment `calciumImagingAnalysis` is used on.
 
 ## PCA-ICA, CNMF-E, or other cell extraction algorithm's don't produce sensible output.
 
@@ -111,3 +111,9 @@ Contrast after user editing:
 - This normally occurs when `transfturboreg` is selected as the `registrationFxn`, in some Windows editions and OSX versions this leads to random baseline shifts. If this occurs change `registrationFxn` to `imtransform`. See below (green selected option).
 
 ![image](https://user-images.githubusercontent.com/5241605/51861116-3f3d7b00-22f0-11e9-8998-3a3224152214.png)
+
+## File or folder dialog box with no instructions
+
+- This is mainly on `OS X`, where in some versions the dialog boxes are not styled with title bars (see below). This is outside of MATLAB's control. If this occurs, check the command window as the instructions should also be provided there (e.g. with `Dialog box: [TITLE]` style text).
+
+![image](https://user-images.githubusercontent.com/5241605/51950743-8d34aa80-23e6-11e9-892a-1138ace4f655.png)
