@@ -91,6 +91,21 @@ Contrast after user editing:
 
 ![image](https://user-images.githubusercontent.com/5241605/51729256-c0162180-2027-11e9-9966-605d114591d0.png)
 
+## Traces in `computeManualSortSignals` GUI are flat.
+
+- Likely this is due to one of the traces having values that are very high, throwing off the estimate used set the y-axis in the GUI (which is constant across all candidate cells). This can be changed by pressing `w`, see below.
+
+### Can't see transients.
+
+![image](https://user-images.githubusercontent.com/5241605/51950315-d84dbe00-23e4-11e9-9a5d-5d34e7c6ed39.png)
+
+### Change the min/max.
+![image](https://user-images.githubusercontent.com/5241605/51950356-07fcc600-23e5-11e9-9166-71282d774cea.png)
+
+### Can now see transients.
+![image](https://user-images.githubusercontent.com/5241605/51950282-bb18ef80-23e4-11e9-8c52-5649175fb0fb.png)
+
+
 ## Blank frames or entire frames have baseline shifted after motion correction in `modelPreprocessMovie`
 
 - This normally occurs when `transfturboreg` is selected as the `registrationFxn`, in some Windows editions and OSX versions this leads to random baseline shifts. If this occurs change `registrationFxn` to `imtransform`. See below (green selected option).
