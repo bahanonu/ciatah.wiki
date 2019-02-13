@@ -27,6 +27,16 @@ java.lang.OutOfMemoryError: GC overhead limit exceeded
 	at java.lang.StringBuilder.<init>(Unknown Source)
 ```
 
+## Selecting `scripts` folder in `Fiji.app` on Mac OS X
+Navigate to the applications folder and select `Fiji.app` and `Show Package Contents`.
+![screen shot 2019-02-12 at 6 46 45 pm](https://user-images.githubusercontent.com/5241605/52684369-e2021600-2efa-11e9-90ec-83d861841182.png)
+
+Then navigate to `/Fiji.app/scripts` and select `Miji.m` then `Get Info`. Select and copy the path as below.
+![screen shot 2019-02-12 at 6 49 11 pm](https://user-images.githubusercontent.com/5241605/52684378-e4fd0680-2efa-11e9-9240-825f5d7824af.png)
+
+When Matlab ask for the Fiji path, press `command + shift + G` in the dialog box to enter the full path manually, press enter, then select open.
+![screen shot 2019-02-12 at 6 52 42 pm](https://user-images.githubusercontent.com/5241605/52684381-ea5a5100-2efa-11e9-9652-30f7b220117c.png)
+
 ## Fiji won't start using `Miji` or `MIJ.start`
 
 - If calling `Miji` or `MIJ.start` does not lead to a Fiji GUI appearing (e.g. the below output is seen in the command window), this is likely because the last Fiji/ImageJ instance was closed improperly (e.g. by closing ImageJ with `File->Quit` or pressing the close button instead of `MIJ.exit` in the Matlab command window), leading to a headless Fiji that cannot be properly closed by Miji/Matlab. 
