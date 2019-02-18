@@ -44,6 +44,7 @@ iopts.backgroundNeutral = repmat(230,[1 3])/255;
 
 * Always sort the cells with the trace, filter, and either images or video cut to transients in the movie.
 * This gets around two types of cells: those with irregular firing patterns that might be thrown out (see below) or those whose filter and traces look good, but are either fragments of a high SNR cell (see __Common issues__) or not actually a cell (e.g. a particulate in the field of view that has transient-like movement).
+* Sometimes two or more cell extraction outputs are for the same cell. In these suspected cases, press `t` in the `signalSorter` interface to pull up images and activity traces of nearby cells to see which have a higher SNR or better cell shape and should be kept.
 
 ## Examples
 
@@ -84,6 +85,13 @@ iopts.backgroundNeutral = repmat(230,[1 3])/255;
 - As noted, without the transient aligned movie (see above), cells with unusual traces might be discarded, e.g. all three below are actual cells when the movie is visualized.
 <img src="https://cloud.githubusercontent.com/assets/5241605/11164758/4ea1c02a-8aae-11e5-90bf-b6314eebb53a.png" alt="drawing" width="600" height="auto"/>
 <!-- ![image](https://cloud.githubusercontent.com/assets/5241605/11164758/4ea1c02a-8aae-11e5-90bf-b6314eebb53a.png) -->
+
+## Neighboring cells
+
+* Sometimes two or more cell extraction outputs are for the same cell. In these suspected cases, press `t` in the `signalSorter` interface to pull up images and activity traces of nearby cells to see which have a higher SNR or better cell shape and should be kept.
+* See below for an example, in which cell #3 (yellow) is a duplicate of cell #1 (blue).
+
+![image](https://user-images.githubusercontent.com/5241605/52926738-ea3bc600-32eb-11e9-9fa1-e05087f3c05a.png)
 
 ## Common issues
 
