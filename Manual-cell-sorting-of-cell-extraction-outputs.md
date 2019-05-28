@@ -43,11 +43,41 @@ __Example bad cell extraction output__
 
 <!-- ![2016_01_20_p460_m19_lineartrack01_s_bad_cellmax_517_1_32](https://user-images.githubusercontent.com/5241605/51698178-6a595f00-1fbe-11e9-940f-5dbcb08d4018.gif) -->
 
+__Press "t" to bring up interface to compare neighboring cells__
+![image](https://user-images.githubusercontent.com/5241605/58516068-9d258680-815b-11e9-95b5-683d7f9b3495.png)
+
+- Users can zoom in on the traces to get a better sense of correlation between activity traces.
+![image](https://user-images.githubusercontent.com/5241605/58516133-d9f17d80-815b-11e9-8faa-50216cb0f9c2.png)
+
+__Press "r" to bring up different views of trace__
+- ROI trace included in instances where the entire movie is already loaded into RAM.
+![image](https://user-images.githubusercontent.com/5241605/58517092-0a86e680-815f-11e9-966e-4a505336afb6.png)
+
+![image](https://user-images.githubusercontent.com/5241605/58517156-4cb02800-815f-11e9-80fb-859d55703058.png)
+
+__Press "c" to bring up the whole movie cut to extraction output activity trace events__
+
+![ezgif-4-5a699a41b244_v2](https://user-images.githubusercontent.com/5241605/58517956-3192e780-8162-11e9-8946-f68fb1b25eab.gif)
+
+![image](https://user-images.githubusercontent.com/5241605/58517239-93058700-815f-11e9-9374-4ea0f2252044.png)
+
+
 ## Best practices
 
 * Always sort the cells with the trace, filter, and either images or video cut to transients in the movie.
 * This gets around two types of cells: those with irregular firing patterns that might be thrown out (see below) or those whose filter and traces look good, but are either fragments of a high SNR cell (see __Common issues__) or not actually a cell (e.g. a particulate in the field of view that has transient-like movement).
 * Sometimes two or more cell extraction outputs are for the same cell. In these suspected cases, press `t` in the `signalSorter` interface to pull up images and activity traces of nearby cells to see which have a higher SNR or better cell shape and should be kept.
+
+## Neighboring cells
+
+* Sometimes two or more cell extraction outputs are for the same cell. In these suspected cases, press `t` in the `signalSorter` interface to pull up images and activity traces of nearby cells to see which have a higher SNR or better cell shape and should be kept.
+* See below for an example, in which cell #3 (yellow) is a duplicate of cell #1 (blue).
+
+![image](https://user-images.githubusercontent.com/5241605/52926738-ea3bc600-32eb-11e9-9fa1-e05087f3c05a.png)
+
+## Common issues
+
+* Cells with high SNR will sometimes be split into multiple cell extraction outputs. Refer to algorithm specific to notes on how to get around this problem.
 
 ## Examples
 
@@ -88,14 +118,3 @@ __Example bad cell extraction output__
 - As noted, without the transient aligned movie (see above), cells with unusual traces might be discarded, e.g. all three below are actual cells when the movie is visualized.
 <img src="https://cloud.githubusercontent.com/assets/5241605/11164758/4ea1c02a-8aae-11e5-90bf-b6314eebb53a.png" alt="drawing" width="600" height="auto"/>
 <!-- ![image](https://cloud.githubusercontent.com/assets/5241605/11164758/4ea1c02a-8aae-11e5-90bf-b6314eebb53a.png) -->
-
-## Neighboring cells
-
-* Sometimes two or more cell extraction outputs are for the same cell. In these suspected cases, press `t` in the `signalSorter` interface to pull up images and activity traces of nearby cells to see which have a higher SNR or better cell shape and should be kept.
-* See below for an example, in which cell #3 (yellow) is a duplicate of cell #1 (blue).
-
-![image](https://user-images.githubusercontent.com/5241605/52926738-ea3bc600-32eb-11e9-9fa1-e05087f3c05a.png)
-
-## Common issues
-
-* Cells with high SNR will sometimes have their cells split. Refer to algorithm specific to note how to get around this problem.
