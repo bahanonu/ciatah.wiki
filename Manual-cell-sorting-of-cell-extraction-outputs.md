@@ -32,11 +32,14 @@ iopts.backgroundNeutral = repmat(230,[1 3])/255;
 [inputImagesSorted, inputSignalsSorted, choices] = signalSorter(inputImages, inputSignals, 'options',iopts);
 ```
 
-<img src="https://user-images.githubusercontent.com/5241605/47396409-68da7b00-d6df-11e8-8c91-e85c3af356b5.png" alt="drawing" width="900" height="auto" />
+## Interface
+<a href="https://user-images.githubusercontent.com/5241605/47396409-68da7b00-d6df-11e8-8c91-e85c3af356b5.png" target="_blank"><img src="https://user-images.githubusercontent.com/5241605/47396409-68da7b00-d6df-11e8-8c91-e85c3af356b5.png" alt="drawing" width="900" height="auto" /></a>
 
-<img src="https://user-images.githubusercontent.com/5241605/34796712-3868cb3a-f60b-11e7-830e-8eec5b2c76d7.gif" alt="drawing" width="600" height="auto"/>
+__Example good cell extraction output__
+<a href="https://user-images.githubusercontent.com/5241605/58501425-3db67f00-8139-11e9-9c16-c7efc8a74144.gif" target="_blank"><img src="https://user-images.githubusercontent.com/5241605/58501425-3db67f00-8139-11e9-9c16-c7efc8a74144.gif" alt="drawing" width="600" height="auto"/></a>
 
-<img src="https://user-images.githubusercontent.com/5241605/51698178-6a595f00-1fbe-11e9-940f-5dbcb08d4018.gif" alt="drawing" width="600" height="auto"/>
+__Example bad cell extraction output__
+<a href="https://user-images.githubusercontent.com/5241605/58501420-3c855200-8139-11e9-8d1a-faea051ce2ea.gif" target="_blank"><img src="https://user-images.githubusercontent.com/5241605/58501420-3c855200-8139-11e9-8d1a-faea051ce2ea.gif" alt="drawing" width="600" height="auto"/></a>
 
 <!-- ![2016_01_20_p460_m19_lineartrack01_s_bad_cellmax_517_1_32](https://user-images.githubusercontent.com/5241605/51698178-6a595f00-1fbe-11e9-940f-5dbcb08d4018.gif) -->
 
