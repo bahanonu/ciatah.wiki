@@ -4,18 +4,21 @@ Page outlines some common issues and fixes to them that may be encountered while
 
 ***
 ## Contents
-  * [PCA-ICA, CNMF-E, or other cell extraction algorithm's don't produce sensible output.](#pca-ica--cnmf-e--or-other-cell-extraction-algorithm-s-don-t-produce-sensible-output)
-  * [Out of memory using `Miji`](#out-of-memory-using--miji-)
-  * [Selecting `scripts` folder in `Fiji.app` on Mac OS X](#selecting--scripts--folder-in--fijiapp--on-mac-os-x)
-  * [Fiji won't start using `Miji` or `MIJ.start`](#fiji-won-t-start-using--miji--or--mijstart-)
-  * [`downloadCnmfGithubRepositories.m` not downloading correctly](#-downloadcnmfgithubrepositoriesm--not-downloading-correctly)
-  * [`modelPreprocessMovie` analysis options list not showing](#-modelpreprocessmovie--analysis-options-list-not-showing)
-  * [`Miji` not loading correctly](#-miji--not-loading-correctly)
-  * [`viewMovie` or other functions where movies need to be loaded end without executing](#-viewmovie--or-other-functions-where-movies-need-to-be-loaded-end-without-executing)
-  * [Contrast is low on cell transient ΔF/F movies using `computeManualSortSignals`](#contrast-is-low-on-cell-transient--f-f-movies-using--computemanualsortsignals-)
-  * [Traces in `computeManualSortSignals` GUI are flat.](#traces-in--computemanualsortsignals--gui-are-flat)
-  * [Blank frames or entire frames have baseline shifted after motion correction in `modelPreprocessMovie`](#blank-frames-or-entire-frames-have-baseline-shifted-after-motion-correction-in--modelpreprocessmovie-)
-  * [File or folder dialog box with no instructions](#file-or-folder-dialog-box-with-no-instructions)
+* [PCA-ICA, CNMF-E, or other cell extraction algorithm's don't produce sensible output.](#pca-ica-cnmf-e-or-other-cell-extraction-algorithms-dont-produce-sensible-output)
+* [Out of memory using Miji](#out-of-memory-using-miji)
+* [Selecting scripts folder in Fiji.app on Mac OS X](#selecting-scripts-folder-in-fijiapp-on-mac-os-x)
+* [Fiji won't start using Miji or MIJ.start](#fiji-wont-start-using-miji-or-mijstart)
+* [downloadCnmfGithubRepositories.m not downloading correctly](#downloadcnmfgithubrepositoriesm-not-downloading-correctly)
+* [modelPreprocessMovie analysis options list not showing](#modelpreprocessmovie-analysis-options-list-not-showing)
+* [Miji not loading correctly](#miji-not-loading-correctly)
+* [viewMovie or other functions where movies need to be loaded end without executing](#viewmovie-or-other-functions-where-movies-need-to-be-loaded-end-without-executing)
+* [Contrast is low on cell transient ΔF/F movies using computeManualSortSignals](#contrast-is-low-on-cell-transient-Δff-movies-using-computemanualsortsignals)
+* [Traces in computeManualSortSignals GUI are flat.](#traces-in-computemanualsortsignals-gui-are-flat)
+   * [Can't see transients.](#cant-see-transients)
+   * [Change the min/max.](#change-the-minmax)
+   * [Can now see transients.](#can-now-see-transients)
+* [Blank frames or entire frames have baseline shifted after motion correction in modelPreprocessMovie](#blank-frames-or-entire-frames-have-baseline-shifted-after-motion-correction-in-modelpreprocessmovie)
+* [File or folder dialog box with no instructions](#file-or-folder-dialog-box-with-no-instructions)
 ***
 
 ## PCA-ICA, CNMF-E, or other cell extraction algorithm's don't produce sensible output.
