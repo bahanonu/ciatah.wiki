@@ -32,6 +32,42 @@ iopts.backgroundNeutral = repmat(230,[1 3])/255;
 [inputImagesSorted, inputSignalsSorted, choices] = signalSorter(inputImages, inputSignals, 'options',iopts);
 ```
 
+### Handling large imaging movies with asynchronous
+
+Run the below commands—keeping in mind to change `inputImages`, `inputSignals`, `iopts.inputMovie`, and `iopts.inputDatasetName` to values appropriate for your data). __Note: only HDF5 files are supported with this feature due to use of spatial chunking.__
+
+```Matlab
+% CRITICAL USER PARAMETERS
+% Input images and signals, change from PCA-ICA to whatever is appropriate for input from user's cell extraction algorithm.
+inputImages = pcaicaAnalysisOutput.IcaFilters; % cell array of [x y nSignals] matrices containing each set of images corresponding to inputSignals objects.
+inputSignals = pcaicaAnalysisOutput.IcaTraces; % cell array of [nSignals frames] matrices containing each set of inputImages signals.
+iopts.inputMovie = ['pathToImagingSessionFolder' filesep 'Verticalday32_motion_corrected.h5'];
+iopts.inputDatasetName = '/1'; % HDF5 dataset name
+
+% MAIN USER parameters: change these as needed
+iopts.preComputeImageCutMovies = 0; % Binary: 0 recommended. 1 = pre-compute movies aligned to signal transients, 0 = do not pre-compute.
+iopts.readMovieChunks = 1; % Binary: 1 recommended. 1 = read movie from HDD, 0 = load entire movie into RAM.
+iopts.showImageCorrWithCharInputMovie = 0; % Binary: 0 recommended. 1 = show the image correlation value when input path to options.inputMovie (e.g. when not loading entire movie into RAM).
+iopts.maxSignalsToShow = 9; %Int: max movie cut images to show
+iopts.nSignalsLoadAsync = 30; % Int: number of signals ahead of current to asynchronously load imageCutMovies, might make the first couple signal selections slow while loading takes place
+iopts.threshold = 0.3; % threshold for thresholding images
+iopts.thresholdOutline = 0.3; % threshold for thresholding images
+
+% OPTIONAL
+iopts.valid = 'neutralStart'; % all choices start out gray or neutral to not bias user
+iopts.cropSizeLength = 20; % region, in px, around a signal source for transient cut movies (subplot 2)
+iopts.cropSize = 20; % see above
+iopts.medianFilterTrace = 0; % whether to subtract a rolling median from trace
+iopts.subtractMean = 0; % whether to subtract the trace mean
+iopts.movieMin = -0.01; % helps set contrast for subplot 2, preset movie min here or it is calculated
+iopts.movieMax = 0.05; % helps set contrast for subplot 2, preset movie max here or it is calculated
+iopts.backgroundGood = [208,229,180]/255;
+iopts.backgroundBad = [244,166,166]/255;
+iopts.backgroundNeutral = repmat(230,[1 3])/255;
+
+[~, ~, choices] = signalSorter(inputImages, inputSignals, 'options',iopts);
+```
+
 ## Interface
 <a href="https://user-images.githubusercontent.com/5241605/47396409-68da7b00-d6df-11e8-8c91-e85c3af356b5.png" target="_blank"><img src="https://user-images.githubusercontent.com/5241605/47396409-68da7b00-d6df-11e8-8c91-e85c3af356b5.png" alt="drawing" width="900" height="auto" /></a>
 
