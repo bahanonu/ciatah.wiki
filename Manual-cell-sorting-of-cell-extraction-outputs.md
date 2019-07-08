@@ -32,9 +32,9 @@ iopts.backgroundNeutral = repmat(230,[1 3])/255;
 [inputImagesSorted, inputSignalsSorted, choices] = signalSorter(inputImages, inputSignals, 'options',iopts);
 ```
 
-### Handling large imaging movies with asynchronous
+### `signalSorter` use with large or remote server imaging movies
 
-Run the below commands—keeping in mind to change `inputImages`, `inputSignals`, `iopts.inputMovie`, and `iopts.inputDatasetName` to values appropriate for your data). __Note: only HDF5 files are supported with this feature due to use of spatial chunking.__
+For imaging movies that are too large to fit into RAM or that are stored on remote systems, run the below commands. Remember to change `inputImages`, `inputSignals`, `iopts.inputMovie`, and `iopts.inputDatasetName` to values appropriate for your data). __Note: only HDF5 files are supported with this feature due to use of spatial chunking.__
 
 ```Matlab
 % CRITICAL USER PARAMETERS
