@@ -41,7 +41,7 @@ For imaging movies that are too large to fit into RAM or that are stored on remo
 % Input images and signals, change from PCA-ICA to whatever is appropriate for input from user's cell extraction algorithm.
 inputImages = pcaicaAnalysisOutput.IcaFilters; % cell array of [x y nSignals] matrices containing each set of images corresponding to inputSignals objects.
 inputSignals = pcaicaAnalysisOutput.IcaTraces; % cell array of [nSignals frames] matrices containing each set of inputImages signals.
-iopts.inputMovie = ['pathToImagingSessionFolder' filesep 'Verticalday32_motion_corrected.h5'];
+iopts.inputMovie = ['pathToImagingSessionFolder' filesep 'MOVIE_FILE_NAME.h5'];
 iopts.inputDatasetName = '/1'; % HDF5 dataset name
 
 % MAIN USER parameters: change these as needed
