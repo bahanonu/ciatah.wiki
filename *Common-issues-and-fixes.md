@@ -37,13 +37,19 @@ Page outlines some common issues and fixes to them that may be encountered while
 
 ## Out of memory using `Miji`
 
--  If you get a `java.lang.OutOfMemoryError: GC overhead limit exceeded` style error (see below) when trying to open a movie with `Miji`, make sure that you initialize MATLAB in the `calciumImagingAnalysis` path or place the `java.opts` file in your MATLAB start-up folder. 
-- This increases the amount of memory allocated so that Java doesn't run out when using Miji to load movies.
-
+-  If you get a `java.lang.OutOfMemoryError: GC overhead limit exceeded` style error (see below code) when trying to open a movie with `Miji`, make sure that you initialize MATLAB in the `calciumImagingAnalysis` path or place the `java.opts` file in your MATLAB start-up folder. 
 ```Matlab
 java.lang.OutOfMemoryError: GC overhead limit exceeded
 	at java.lang.AbstractStringBuilder.<init>(Unknown Source)
 	at java.lang.StringBuilder.<init>(Unknown Source)
+```
+
+- On Windows, you can change the start-up folder as below or in general see https://www.mathworks.com/help/matlab/matlab_env/matlab-startup-folder.html.
+![image](https://user-images.githubusercontent.com/5241605/64047075-94f63200-cb22-11e9-890b-6b43db669412.png)
+
+- `java.opts` increases the amount of memory allocated so that Java doesn't run out when using Miji to load movies. To change the amount of memory allocated (calciumImagingAnalysis sets to 7 Gb by default), change the below to a higher or lower number, e.g. 9 Gb would be `-Xmx9000m`.
+```Java
+-Xmx7000m
 ```
 
 ## Selecting `scripts` folder in `Fiji.app` on Mac OS X
