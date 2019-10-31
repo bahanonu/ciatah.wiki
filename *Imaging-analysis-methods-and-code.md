@@ -56,7 +56,15 @@ Find an overview of calcium imaging analysis methods at https://bahanonu.com/bra
 
 - ABLE: An Activity-Based Level Set Segmentation Algorithm for Two-Photon Calcium Imaging Data
   - http://www.eneuro.org/content/4/5/ENEURO.0012-17.2017
-  - https://github.com/StephanieRey/ABLE
+  - https://github.com/StephanieRey/ABLE.
+
+- STNeuroNet: Fast and robust active neuron segmentation in two-photon calcium imaging using spatiotemporal deep learning
+  - https://www.pnas.org/content/116/17/8554.short  
+
+## Cell-extraction correction
+
+- NAOMi (Neural Anatomy and Optical Microscopy)
+  - https://www.biorxiv.org/content/10.1101/726174v1.full
 
 ## Full packages
 - Suite2P
@@ -67,6 +75,14 @@ Find an overview of calcium imaging analysis methods at https://bahanonu.com/bra
 
 - CaImAn (Computational toolbox for large scale Calcium Imaging Analysis)
   - https://github.com/simonsfoundation/CaImAn
+
+- CALIMA: The Semi-automated open-source Calcium imaging analyzer
+  - https://doi.org/10.1016/j.cmpb.2019.104991
+  - https://aethelraed.nl/calciumimaginganalyser/index.html
+
+- NETCAL: An interactive platform for large-scale, NETwork and population dynamics analysis of CALcium imaging recordings
+  - https://zenodo.org/record/1119026#.XT9GdxSYVds
+  - http://www.itsnetcal.com/
 
 ## Standards
 - https://github.com/NeurodataWithoutBorders/api-matlab
