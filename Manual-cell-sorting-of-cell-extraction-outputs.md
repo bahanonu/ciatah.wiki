@@ -74,12 +74,24 @@ iopts.backgroundNeutral = repmat(230,[1 3])/255;
 <a href="https://user-images.githubusercontent.com/5241605/47396409-68da7b00-d6df-11e8-8c91-e85c3af356b5.png" target="_blank"><img src="https://user-images.githubusercontent.com/5241605/47396409-68da7b00-d6df-11e8-8c91-e85c3af356b5.png" alt="drawing" width="900" height="auto" /></a>
 
 __Example good cell extraction output__
+
 <a href="https://user-images.githubusercontent.com/5241605/58501425-3db67f00-8139-11e9-9c16-c7efc8a74144.gif" target="_blank"><img src="https://user-images.githubusercontent.com/5241605/58501425-3db67f00-8139-11e9-9c16-c7efc8a74144.gif" alt="drawing" width="600" height="auto"/></a>
 
 __Example bad cell extraction output__
+
 <a href="https://user-images.githubusercontent.com/5241605/58501420-3c855200-8139-11e9-8d1a-faea051ce2ea.gif" target="_blank"><img src="https://user-images.githubusercontent.com/5241605/58501420-3c855200-8139-11e9-8d1a-faea051ce2ea.gif" alt="drawing" width="600" height="auto"/></a>
 
 <!-- ![2016_01_20_p460_m19_lineartrack01_s_bad_cellmax_517_1_32](https://user-images.githubusercontent.com/5241605/51698178-6a595f00-1fbe-11e9-940f-5dbcb08d4018.gif) -->
+
+__Jump to arbitrary cells__
+- Click the cell map window or press `V` and a orange cross hair will appear, this will take the user to the clicked upon cell.
+![image](https://user-images.githubusercontent.com/5241605/68536470-1549c800-0308-11ea-84fa-be12deadb329.png)
+- Or select the full cellmap, will obtain the same result.
+![image](https://user-images.githubusercontent.com/5241605/68536494-9ef99580-0308-11ea-9040-618d6d836440.png)
+- This cell can be viewed like normal.
+![image](https://user-images.githubusercontent.com/5241605/68536471-21358a00-0308-11ea-804b-b831d236cb4d.png)
+- Users can then press `Y` to take them back to the last sorted cell (here #2). This function works even with the `G` go to new signal via index number command.
+![image](https://user-images.githubusercontent.com/5241605/68536472-2c88b580-0308-11ea-811d-f40ad5ddf94e.png)
 
 __Press "t" to bring up interface to compare neighboring cells__
 ![image](https://user-images.githubusercontent.com/5241605/58516068-9d258680-815b-11e9-95b5-683d7f9b3495.png)
