@@ -31,6 +31,12 @@ testMovieFFT = normalizeMovie(testMovie,'normalizationType','matlabFFT_test','se
 * Should get a movie output similar to the below, where there is the original movie, the FFT movie, the original/FFT movie, and the dfof of original/FFT movie.
 ![image](https://cloud.githubusercontent.com/assets/5241605/11490967/559152e2-9792-11e5-839b-a93811df70ce.png)
 
+### Matlab test function movie output
+
+Similar to above, showing results when using `lowpassFFTDivisive` normalization (`matlab divide by lowpass before registering` in `modelPreprocessMovie` and `viewMovieRegistrationTest` functions) with `freqLow = 0` and `freqHigh` set to `1`, `4`, and `20`. This corresponds to removing increasingly smaller features from the movie.
+
+![2014_04_01_p203_m19_check01_fft_example-3](https://user-images.githubusercontent.com/5241605/71422606-aec30400-2640-11ea-8ffb-41cdeea771c1.gif)
+
 ### ImageJ test function
 To test the ImageJ FFT and determine the best parameters for a given set of movies, run the following function on a test movie matrix:
 ```Matlab
