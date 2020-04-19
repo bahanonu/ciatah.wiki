@@ -1,5 +1,13 @@
 Scripts to register movies to remove motion.
 
+## Calculating final transformation after multiple registration iterations.
+It is possible to use the output from motion correction (often done with `turboregMovie` or `modelPreprocessMovieFunction`) to transform the movie at later times if needed. There are two ways to do this:
+- iteratively perform each motion correction step (e.g. same order as in `modelPreprocessMovieFunction`) or
+- create the translation/skew/rotation matrices for each step using `ResultsOutOriginal` and combine for all iterations as `totalTranformMatrix = (R2'*S2'*T2'*R1'*S1'*T1')'`. Note the order matters.
+  - Where `1, 2, ...` indicate matrix for iterations `1,2,...` and `R, S, T` are rotation, skew (shear + scale) and translation matrices, respectively. 
+  - For 3 iterations would be `(R3'*S3'*T3'*R2'*S2'*T2'*R1'*S1'*T1')'`  or alternatively `T1*S1*R1*T3*S3*R2*T3*S3*R3`. 
+  - For translation/rotation matrices, use definitions in https://www.mathworks.com/help/images/matrix-representation-of-geometric-transformations.html to construct them.
+
 ## Turboreg
 ### Compiling `turboreg` and `transfturboreg` mex file
 * Can compile on your system using the following command 
