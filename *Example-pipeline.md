@@ -2,6 +2,8 @@
 
 Below is an example `cacliumImagingAnalysis` pipeline using the command line for those that do not want to use the class or want to create their own custom batch analyses. It assumes you have already run `example_downloadTestData` to download the example test data.
 
+Can also access by typing `edit ciapkg.demo.cmdLinePipeline` into the command line.
+
 ```MATLAB
 % Running calciumImagingAnalysis command line
 
