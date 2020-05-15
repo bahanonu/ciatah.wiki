@@ -32,6 +32,9 @@ opts.RegisTypeFinal = 2 % 3 = rotation/translation and iso scaling; 2 = rotation
 % Global IDs is a matrix of [globalID sessionID]
 % Each (globalID, sessionID) pair gives the within session ID for that particular global ID
 globalIDs = alignmentStruct.globalIDs;
+
+% View the cross-session matched cells, saved to `private\_tmpFiles` sub-folder.
+[success] = createMatchObjBtwnTrialsMaps(inputImages,alignmentStruct);
 ```
 
 In certain cases, you want to run analysis on the registered images, see below.
