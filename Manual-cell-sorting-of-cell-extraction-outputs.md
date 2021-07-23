@@ -1,3 +1,5 @@
+# __Please use the online documentation website going forward: https://bahanonu.github.io/ciatah/__
+
 # Manual cell sorting of cell extraction outputs
 
 This page will go over best practices and common issues seen when sorting cells from PCA-ICA. Advice can also apply to other cell sorting algorithms (CNMF, etc.).
