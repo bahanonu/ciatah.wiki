@@ -1,3 +1,5 @@
+# __Please use the online documentation website going forward: https://bahanonu.github.io/ciatah/__
+
 Scripts to register movies to remove motion.
 
 ## Calculating final transformation after multiple registration iterations.
