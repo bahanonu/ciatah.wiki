@@ -1,3 +1,5 @@
+# __Please use the online documentation website going forward: https://bahanonu.github.io/ciatah/__
+
 # Preprocessing: Temporal downsampling
 
 Example code to run the downsample test function with the following commands:
