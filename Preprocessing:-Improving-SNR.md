@@ -1,3 +1,5 @@
+# __Please use the online documentation website going forward: https://bahanonu.github.io/ciatah/__
+
 # Preprocessing: Improving SNR
 
 This relates to methods within the `calciumImagingAnalysis` class for checking ΔF/F during cell sorting and ways to improve SNR (esp. in miniscope movies), also see [Preprocessing:-Spatial-filtering](../Preprocessing:-Spatial-filtering).
