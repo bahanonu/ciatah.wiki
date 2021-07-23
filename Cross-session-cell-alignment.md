@@ -1,3 +1,5 @@
+# __Please use the online documentation website going forward: https://bahanonu.github.io/ciatah/__
+
 # Cross-day or -session cell alignment alignment
 
 Find the main function at https://github.com/bahanonu/calciumImagingAnalysis/blob/master/classification/matchObjBtwnTrials.m
