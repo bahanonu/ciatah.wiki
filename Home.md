@@ -1,8 +1,6 @@
+# __Please use the online documentation website going forward: https://bahanonu.github.io/ciatah/__
+
 Welcome to the `CIAtah` wiki!
-
-__Please use the online documentation website going forward: https://git.io/ciatah_docs.__
-
-
 
 See the sidebar for a list of help pages or see below. If a topic is not covered, let me know and I can see about adding it.
 
