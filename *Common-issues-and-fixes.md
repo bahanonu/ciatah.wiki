@@ -1,5 +1,7 @@
 # Common issues and fixes
 
+__Please use the online documentation website going forward: https://bahanonu.github.io/ciatah/
+
 Page outlines some common issues and fixes to them that may be encountered while using `calciumImagingAnalysis`. These are mostly due to quirks specific to MATLAB, Fiji, or the computing environment `calciumImagingAnalysis` is used on.
 
 ***
