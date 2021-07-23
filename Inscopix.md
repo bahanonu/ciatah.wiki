@@ -1,3 +1,5 @@
+# __Please use the online documentation website going forward: https://bahanonu.github.io/ciatah/__
+
 # Inscopix
 
 Documentation related to Inscopix-specific functions on the repository.
