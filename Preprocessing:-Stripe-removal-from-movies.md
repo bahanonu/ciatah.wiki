@@ -1,3 +1,5 @@
+# __Please use the online documentation website going forward: https://bahanonu.github.io/ciatah/__
+
 # Stripe removal from movies
 
 Some cameras will produce vertical and/or horizontal stripes in the movies that users will want to remove. Below is an example of process to remove strip from movies. The underlying function is `removeStripsFromMovie` and users can remove using `modelPreprocessMovie` module in the `calciumImagingAnalysis` class. 
